@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 👤 About Me:
 Next level in universe<br>learning lua <br>working on Hermetix <br>
 
 
