@@ -1,5 +1,6 @@
 # 👤 About Me:
 non<br>non<br>non <br>
+In this world, conversation is nothing but a repetition of emptiness
 
 
 ## 🌐 Socials:
