@@ -1,5 +1,5 @@
 # 👤 About Me:
-Next level in universe<br>learning lua <br>working on Hermetix <br>
+non<br>non<br>non <br>
 
 
 ## 🌐 Socials:
